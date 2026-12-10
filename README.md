@@ -2,12 +2,8 @@
 
 Claude maxxing
 
-## Contact
-
-- 📧 Email: [aayushsubramaniam@gmail.com](mailto:aayushsubramaniam@gmail.com)
-- 💼 LinkedIn: www.linkedin.com/in/aayushsubramaniam/
-- 🌐 Website: www.aayushsubramaniam.com
-
+- Email: [aayushsubramaniam@gmail.com](mailto:aayushsubramaniam@gmail.com)
+- LinkedIn: www.linkedin.com/in/aayushsubramaniam/
 <!--
 - 🌐 Website: www.aayushsubramaniam.com
 **aayushsss1/aayushsss1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
